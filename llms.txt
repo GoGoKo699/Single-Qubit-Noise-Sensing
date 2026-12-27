@@ -1,0 +1,20 @@
+# Single-qubit noise sensing
+
+How well can a qubit with only classical side memory detect weak Markovian noise? For the square root of the signal rate, fast measurement and reset achieve the optimal leading information. A fluorescence experiment separates missed photons and dephasing.
+
+## Read by question
+
+- [Overview](README.md) gives the memory restriction and main results.
+- [Information theorem](science/sensitivity.md) defines the qubit model and the common eigenline test. Read the second-moment argument for the converse, the pure-ensemble estimate for uniformity in time and the polynomial chart for the zero case.
+- [Hidden relaxation](science/damping.md) gives the rate information ceiling, near-ground probes, a finite-error decision and the protected Bell comparison.
+- [Counting only](science/fluorescence.md) gives the identical one-drive laws, pilot inversion, two pulse times, score probabilities, time budget and adaptive converse.
+- [Related work](references/RELATED_WORK.md) identifies the prior reset criterion, feedback bounds and fluorescence model. [Bibliography](references/references.bib)
+
+## Learn and reproduce
+
+- [Source bridge](learning/ANCHOR.md) connects the Paris review to output information.
+- [Map](learning/MILESTONES.md) covers M01–M09 foundations, M10–M18 feedback and the weak limit, M19–M22 hidden damping, M23–M30 fluorescence.
+- [Worked example](learning/TUTORIAL.md) explains why the smaller second score can indicate dephasing.
+- [Checks](verification/README.md) explains how to run [the numerical program](verification/verify.py).
+
+Use the positive-side limit in the square-root coordinate. Keep the rate coordinate separate. A vanishing leading coefficient does not imply that detection is impossible. The unknown-calibration test assumes exact timing, small loss, a common efficiency, a known relative drive and a compact underdamped regime. Every trial contributes to elapsed time. The calibrated binomial example illustrates one pair only.

@@ -198,6 +198,6 @@ For a limit protocol require convergence of output expectations for all bounded 
 \qquad L=\|\mathcal S\|_{1\to1,\mathrm{Herm}} .
 ```
 
-Here $`L`$ denotes the induced trace norm on Hermitian inputs, also bounding its blockwise action on the classical record. Each intervening channel contracts that norm, and the two ordered time integrals occupy a triangle. First differences therefore recover convergent derivatives at each interior point. Testing $`X_f^2`$ as well passes the bound to the limit, followed by the supremum over tests. An unmodeled quantum register carried through an exposure would invalidate the two-dimensional calculation.
+Here $`L`$ denotes the induced trace norm on Hermitian inputs, also bounding its blockwise action on the classical record. Each intervening channel contracts that norm, and the two ordered time integrals occupy a triangle. First differences therefore recover convergent derivatives at each interior point. For a test against zero we also require the limiting experiment to include the null law. In the damping model the uniform phase-flip coupling gives its continuous extension to zero. Testing $`X_f^2`$ as well passes the bound to the limit, followed by the supremum over tests. An unmodeled quantum register carried through an exposure would invalidate the two-dimensional calculation.
 
 [Next, the sharp damping bound](damping.md) · [Finite checks](../verification/README.md)
