@@ -127,3 +127,9 @@ Use M08 and M28 to [account for pilot waits, early clicks, dark windows and rest
 ### M30 How much unobserved decay can feedback tolerate?
 
 Bring M18, M21–M22 and M27–M29 together. In the [continuous counting converse](../science/fluorescence.md#why-adaptive-driving-cannot-improve-the-order), a registered jump contributes another nonnegative square while hidden decay limits sensitivity. Compare with the [two-power guarantee](../science/fluorescence.md#experiment-and-result) to locate the crossover when the time budget approaches the inverse hidden decay rate at the loss cap. State where the result fixes an exact coefficient, where it fixes only a scale, and which detector and memory assumptions each conclusion needs.
+
+## Apply the final milestone
+
+Compute the two-by-two determinant between no jump and a jump at time t, then integrate its square and compare with the error caused by projecting onto the original basis.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

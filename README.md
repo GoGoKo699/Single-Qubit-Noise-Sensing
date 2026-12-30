@@ -4,6 +4,10 @@
 
 A useful probe state has a simple property. Background jumps leave it on the same line, while at least one signal jump moves it off that line. Then an orthogonal measurement can reveal an event that the background alone cannot produce to first order.
 
+## How often to intervene
+
+For the nonnormal background in the reset example, a qubit measured along its predicted no-jump direction keeps a nonvanishing fraction of fast-control sensitivity exactly when the tick length is O(√κ). The [regular-grid proof](science/extension.md) covers adaptive control at tick boundaries and the [channel check](verification/check_extension.py) compares two readouts.
+
 ## How much information survives?
 
 Write $`\kappa`$ for the signal rate and $`T`$ for the total exposure time. For a pure state $`u`$, let $`b(u)`$ and $`s(u)`$ be its rates of leaving its line under the background and unit-strength signal, respectively. With known Markovian jumps, ideal fast control and no retained auxiliary quantum system, the optimal quantum Fisher information obeys
