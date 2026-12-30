@@ -18,3 +18,8 @@ How well can a qubit with only classical side memory detect weak Markovian noise
 - [Checks](verification/README.md) explains how to run [the numerical program](verification/verify.py).
 
 Use the positive-side limit in the square-root coordinate. Keep the rate coordinate separate. A vanishing leading coefficient does not imply that detection is impossible. The unknown-calibration test assumes exact timing, small loss, a common efficiency, a known relative drive and a compact underdamped regime. Every trial contributes to elapsed time. The calibrated binomial example illustrates one pair only.
+
+## How often must a single qubit be interrogated?
+
+- [Model and proof](science/extension.md) — For the stated nonnormal background, the optimal information rate for √κ under arbitrary single-qubit feedback on a grid of spacing h is Θ(κ/(κ+h²)).
+- [Finite check](verification/check_extension.py)

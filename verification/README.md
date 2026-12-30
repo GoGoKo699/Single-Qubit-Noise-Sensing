@@ -52,3 +52,7 @@ With 100,000 independent second-power trials, declare dephasing for 162 or fewer
 ## Numerical scope
 
 The ordinary matrix identities use absolute and relative tolerances of $`2\times10^{-11}`$. A two-step forward stencil of spacing $`10^{-5}`$ checks pulse derivatives to $`10^{-9}`$ and their ratios to $`10^{-8}`$. The finite-step reset comparisons allow for the analytical short-time remainder. These checks cover selected finite instances. The uniform bounds over control schedules and the limiting detection laws rely on the proofs.
+
+## [How often must a single qubit be interrogated?](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy, scipy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
